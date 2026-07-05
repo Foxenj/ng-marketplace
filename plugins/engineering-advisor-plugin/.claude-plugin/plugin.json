@@ -1,0 +1,13 @@
+{
+  "name": "engineering-advisor-plugin",
+  "version": "1.0.0",
+  "description": "Teaches Claude to think before answering any technical question. Instead of jumping to a solution, Claude first clarifies assumptions, enumerates possible approaches, compares their tradeoffs, recommends the best fit, and flags edge cases — producing structured, defensible answers every time.",
+  "author": {
+    "name": "NG",
+    "email": "n.g@email.com",
+    "url": "mailto:n.g@email.com"
+  },
+  "repository": "https://github.com/ng/ng-marketplace",
+  "license": "MIT",
+  "keywords": ["engineering", "structured-thinking", "tradeoffs", "best-practices", "advisor", "decision-making"]
+}

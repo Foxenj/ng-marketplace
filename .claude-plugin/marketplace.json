@@ -1,0 +1,25 @@
+{
+  "name": "ng-marketplace",
+  "owner": {
+    "name": "NG",
+    "email": "n.g@email.com"
+  },
+  "metadata": {
+    "description": "NG's official skills marketplace — curated skills that make Claude a better engineering advisor. Each plugin in this marketplace teaches Claude a structured reasoning or workflow pattern, helping developers get more thoughtful, rigorous answers instead of quick, shallow ones.",
+    "homepage": "https://github.com/ng/ng-marketplace",
+    "tags": ["engineering", "productivity", "best-practices", "structured-thinking"],
+    "keywords": ["engineering-advisor", "think-before-answering", "tradeoff-analysis", "decision-making", "structured-reasoning", "technical-guidance"]
+  },
+  "plugins": [
+    {
+      "name": "engineering-advisor-plugin",
+      "description": "Teaches Claude to think before answering any technical question. Instead of jumping to a solution, Claude first clarifies assumptions, enumerates possible approaches, compares their tradeoffs, recommends the best fit, and flags edge cases — producing structured, defensible answers every time.",
+      "version": "1.0.0",
+      "source": "./plugins/engineering-advisor-plugin",
+      "category": "productivity",
+      "author": {
+        "name": "NG"
+      }
+    }
+  ]
+}
